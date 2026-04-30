@@ -1,0 +1,17 @@
+body {
+  height: 100vh;
+}
+.card {
+  display: grid;
+  grid-template-rows: 50% 30% 20%;
+  width: 200px; /* largura do box */
+  height: 260px; /* altura do box */
+  border: 0.1px solid; /* borda */
+  border-radius: 10px;/*  radius do box */
+
+  .div1 {
+    margin: 0.2rem;
+    background-color: rgba(0, 0, 0, 0.274);
+    border-radius: 10px;
+  }
+}

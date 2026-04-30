@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="wclassth=device-wclassth, initial-scale=1.0"
+    />
+    <title>petshop</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/output.css" />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="bg-blue-700 flex items-center justify-around w-full fixed h-16 bottom-0 md:top-0"
+      >
+        <div class="menu768 w-full px-8 cursor-pointer">
+          <ul class="flex gap-3 text-blue-50">
+            <li class="mr-auto">Home</li>
+
+            <li class>Carrinho</li>
+            <li>Favoritos</li>
+            <li>lista de compras</li>
+            <li class="ml-auto">Perfil</li>
+          </ul>
+        </div>
+        <i class="bi bi-person"></i>
+        <i class="bi bi-basket3"></i>
+        <i class="bi bi-plus-circle-fill"></i>
+        <i class="bi bi-heart"></i>
+        <i class="bi bi-list"></i>
+      </nav>
+    </header>
+
+    <!-- começo do main -->
+    <main class="container md:mt-20 grid-cols-1 mx-0">
+      <div class="template768">
+        <div class="div1 thumbmail rounded-4xl">
+          <img src="assets/img/thumbmail2.jpg" alt="" srcset="" />
+        </div>
+        <div class="div2 thumbmail self-center">
+          <img src="assets/img/thumbmail.jpg" alt="" srcset="" />
+        </div>
+        <div class="div3 sm:m-0">
+          <h2 class="titleOne">Seu doguinho agradece</h2>
+          <img class="dogimag" src="assets/img/imgdogFUNDO.png" alt="" />
+        </div>
+      </div>
+      <h1 class="textProdutos ms-6 mt-3">Produtos recomendados</h1>
+      <section class="flex ms-6">
+        <div class="carrosel">
+          <div class="card">
+            <div class="div1"><img src="assets/img/produto1.jpg" alt="" /></div>
+            <div></div>
+          </div>
+          <div class="card">
+            <div class="div1"><img src="assets/img/produto2.jpg" /></div>
+          </div>
+          <div class="card">
+            <div class="div1">
+              <img src="assets/img/produto3.jpg" alt="" srcset="" />
+            </div>
+          </div>
+          <div class="card">
+            <div class="div1"><img src="assets/img/produto4.jpg" alt="" /></div>
+          </div>
+          <div class="card"></div>
+        </div>
+      </section>
+      <section class="banners grid grid-cols-2 gap-x-2">
+        <div class="bannerOne">
+          <img src="assets/img/banner-00-t-1.webp" alt="" />
+        </div>
+        <div class="bannerTwo">
+          <img src="assets/img/banner-01-t-1.webp" alt="" />
+        </div>
+      </section>
+
+      <!-- sessão de contato -->
+    </main>
+
+    <!-- começo footer -->
+
+    <footer class="bg-blue-700 text-white py-6 mt-8">
+      <div
+        class="container mx-auto flex flex-col md:flex-row justify-between items-center"
+      >
+        <div class="mb-4 md:mb-0">
+          <h4 class="font-bold text-lg mb-2">PetShop</h4>
+          <p>Endereço: Rua dos Animais, 123 - Centro</p>
+          <p>Telefone: (11) 99999-9999</p>
+          <p>Email: contato@petshop.com</p>
+        </div>
+        <div class="flex flex-col items-center">
+          <span class="font-semibold mb-2">Siga nossas redes sociais:</span>
+          <div class="flex gap-4 text-2xl">
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="text-white hover:text-pink-400"
+              aria-label="Instagram"
+              ><i class="bi bi-instagram"></i
+            ></a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              class="text-white hover:text-blue-400"
+              aria-label="Facebook"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a
+              href="https://wa.me/5511999999999"
+              target="_blank"
+              class="text-white hover:text-green-400"
+              aria-label="WhatsApp"
+              ><i class="bi bi-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 text-xs text-blue-200">
+        &copy; 2026 PetShop. Todos os direitos reservados.
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,16 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>card</title>
-    <link rel="stylesheet" href="main.css" />
+    <title>Document</title>
   </head>
-  <body>
-    <div class="card">
-      <div class="div1"></div>
-      <div class="div2"></div>
-      <div class="div3"></div>
-    </div>
-  </body>
+  
+<body>
+
+<h1>Image Pixel Manipulation</h1>
+<input type="file" id="imageLoader" accept="image/*">
+<canvas id="imageCanvas" style="width:500px,height=500px"></canvas>
+<div class="controls">
+	<button id="zoomIn">Zoom In</button>
+	<button id="zoomOut">Zoom Out</button>
+	<label for="colorPicker">Chose Pixel Color</label>
+	<input type="color" id="colorPicker">
+</div>
+<script src="script.js"></script>
+</body>
 </html>

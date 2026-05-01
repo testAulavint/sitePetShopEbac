@@ -19,7 +19,7 @@
       <nav
         class="bg-blue-700 flex items-center justify-around w-full fixed h-16 bottom-0 md:top-0"
       >
-        <div class="menu768 w-full px-8 cursor-pointer">
+        <div class="menu768 w-full px-8">
           <ul class="flex gap-3 text-blue-50">
             <li class="mr-auto">Home</li>
 
@@ -38,7 +38,7 @@
     </header>
 
     <!-- começo do main -->
-    <main class="container md:mt-20 grid-cols-1 mx-0">
+    <main class="md:mt-20 grid-cols-1 mx-0">
       <div class="template768">
         <div class="div1 thumbmail rounded-4xl">
           <img src="assets/img/thumbmail2.jpg" alt="" srcset="" />
@@ -47,17 +47,25 @@
           <img src="assets/img/thumbmail.jpg" alt="" srcset="" />
         </div>
         <div class="div3 sm:m-0">
-          <h2 class="titleOne">Seu doguinho agradece</h2>
+          <h2 class="titleOne lg:hidden">Seu doguinho agradece</h2>
           <img class="dogimag" src="assets/img/imgdogFUNDO.png" alt="" />
         </div>
       </div>
+
+      <!-- tela 1024 do banner -->
+
+      <div class="g2a lg: flex justify-around w-full sm:hidden">
+        <div class="div1 thumbmail">
+          <img src="assets/img/thumbmail2.jpg" alt="" srcset="" />
+        </div>
+        <div class="div2 thumbmail self-center">
+          <img src="assets/img/thumbmail.jpg" alt="" srcset="" />
+        </div>
+      </div>
+
       <h1 class="textProdutos ms-6 mt-3">Produtos recomendados</h1>
       <section class="flex ms-6">
         <div class="carrosel">
-          <div class="card">
-            <div class="div1"><img src="assets/img/produto1.jpg" alt="" /></div>
-            <div></div>
-          </div>
           <div class="card">
             <div class="div1"><img src="assets/img/produto2.jpg" /></div>
           </div>
@@ -72,7 +80,7 @@
           <div class="card"></div>
         </div>
       </section>
-      <section class="banners grid grid-cols-2 gap-x-2">
+      <section class="banners grid grid-cols-2 gap-x-2 sm:hidden">
         <div class="bannerOne">
           <img src="assets/img/banner-00-t-1.webp" alt="" />
         </div>
@@ -81,6 +89,61 @@
         </div>
       </section>
 
+      <!-- banners para telas 1024 -->
+
+      <section class="lg:flex justify-around w-full">
+        <div class="bannerOne">
+          <img src="assets/img/banner-00-t-1.webp" alt="" />
+        </div>
+        <div class="bannerTwo">
+          <img src="assets/img/banner-01-t-1.webp" alt="" />
+        </div>
+      </section>
+      <!-- sesão de contatos -->
+      <div class="md:grid md:grid-cols-2 gap-3">
+        <div class="contatos grid-cols-2 md:w-full m-0 p-0">
+          <div class="contatos flex flex-col">
+            <h3 class="text-center">CONTATOS</h3>
+            <input class="md:w-full" type="text" placeholder="Nome" />
+            <input class="md:w-full" type="email" placeholder="E-mail" />
+
+            <textarea
+              class="md:w-full"
+              placeholder="Digite o que deseja"
+              id=""
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- divisão comentarios -->
+        <div class="">
+          <h3 class="text-center">COMENTARIOS</h3>
+          <div class="sessaoComentarios flex">
+            <div class="coments text-center">
+              <div class="frist"><p>Ótima qualidade,<br> meu pet adorou!</p></div>
+              <div class="secund"></div>
+            </div>
+            <div class="coments">
+              <div class="frist">
+                <p>Produto chegou rápido e <br> bem embalado</p>
+              </div>
+              <div class="secund"></div>
+            </div>
+            <div class="coments">
+              <div class="frist">
+                <p>Não atendeu muito <br>às expectativas, <br>poderia ser melhor.</p>
+              </div>
+              <div class="secund"></div>
+            </div>
+            <div class="coments">
+              <div class="frist">
+                <p>Excelente custo-benefício,<br> recomendo</p>
+              </div>
+              <div class="secund"></div>
+            </div>
+          </div>
+        </div>
+      </div>
       <!-- sessão de contato -->
     </main>
 

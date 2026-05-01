@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+*{
+  box-sizing: border-box;
+}
+
 .bi {
   align-self: center;
   font-size: 20px;
@@ -7,8 +11,8 @@
 }
 /*desaparecendo com o menu de barra superior*/
 @media (width <= 768px) {
-  .thumbmail {
-    width: 100%;
+  .g2a {
+    display: none;
   }
 
   .container {
@@ -24,6 +28,9 @@
     width: 100%;
   }
   .titleOne {
+    display: none;
+  }
+  .banners{
     display: none;
   }
 }
@@ -95,7 +102,7 @@ section::-webkit-scrollbar {
   grid-template-rows: 1fr min-content;
   width: 150px; /* largura do box */
   height: 150px; /* altura do box */
-  border: 0.1px solid; /* borda */
+
   border-radius: 10px; /*  radius do box */
   flex-shrink: 0; /* 🔥 NÃO DEIXA ENCOLHER */
   scroll-snap-align: start;
@@ -111,4 +118,60 @@ section::-webkit-scrollbar {
       object-fit: cover;
     }
   }
+}
+
+@media (width >=1024px) {
+  .template768 {
+    display: none;
+  }
+  .banners{
+    display: none;
+  }
+  main{
+    width: 100%;
+  }
+  .thumbmail {
+    width: auto;
+    
+  }
+}
+.contatos{
+  row-gap:0.7rem ;
+}
+input{
+  padding: 0.5rem;
+  border: 1px solid;
+  margin: 0 1rem;
+  border-radius: 1rem;
+
+}
+textarea{
+  height: 150px;
+  border: 1px solid; 
+  border-radius: 1rem;
+  margin: 0 1rem;
+  padding: 0.5rem;
+}
+.coments {
+  display: grid;
+  grid-template-rows: 70% 30%;
+  min-width: 200px;
+  height: 220px;
+  border: 1px solid;
+  flex-shrink: 0;    
+  .frist {
+    text-align: justify;
+    hyphens: auto;
+    line-height: 1.6;
+    border-bottom: 1px solid;
+    background-color: orange;
+    padding: 1rem;
+    overflow-wrap: break-word;  /* padrão mais moderno */
+  }
+}
+.sessaoComentarios{
+  margin:  1rem 0 1rem 1rem;
+  
+  overflow-x: auto;   /* ativa scroll horizontal */
+  gap: 10px;
 }
